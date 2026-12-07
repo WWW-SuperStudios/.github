@@ -15,3 +15,7 @@
 <p align="center"><i>Interfusion opens by invitation.</i></p>
 
 <p align="center"><a href="https://wwwsuperstudios.com/gh"><b>wwwsuperstudios.com</b></a> · join the Interfusion waitlist · <a href="mailto:hello@wwwsuperstudios.com">hello@wwwsuperstudios.com</a></p>
+
+## Licence
+
+Original profile text is licensed under [CC BY 4.0](../LICENSE). Credit WWW SuperStudios. The banner and logo are reserved. See [NOTICE](../NOTICE).
